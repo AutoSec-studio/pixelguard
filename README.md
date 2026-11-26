@@ -1,10 +1,20 @@
 # PixelGuard Sentinel Lite 🛡️
 
 > **Autonomous Ad Pixel & Conversion Tracking Watchdog (Free Open-Core Edition)**
+>
+> <p align="left">
+  <a href="https://github.com/AutoSec-studio/pixelguard"><img src="https://img.shields.io/badge/python-3.10+-3776AB.svg?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg?style=flat-square" alt="MIT License"></a>
+  <a href="https://github.com/AutoSec-studio/pixelguard"><img src="https://img.shields.io/badge/tests-9%20passed-brightgreen?style=flat-square&logo=pytest" alt="Tests"></a>
+  <a href="https://github.com/AutoSec-studio/pixelguard"><img src="https://img.shields.io/badge/Audits-Meta_%7C_GA4_%7C_TikTok-8A2BE2?style=flat-square" alt="Supported"></a>
+  <a href="https://t.me/autosec_studio"><img src="https://img.shields.io/badge/Telegram-@autosec__studio-229ED9?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="https://whop.com/autosec/"><img src="https://img.shields.io/badge/Whop_Store-Get_Pro_$10-FF5C00?style=flat-square&logo=whop&logoColor=white" alt="Whop"></a>
+  <a href="https://payhip.com/"><img src="https://img.shields.io/badge/Payhip-Get_Pro_$10-00D2FF?style=flat-square" alt="Payhip"></a>
+</p>
 
 An open-core automation utility engineered by **AutoSec Studio** for e-commerce stores and digital businesses.
 
-![PixelGuard Sentinel Banner](docs/banner.jpg)
+
 
 ---
 
